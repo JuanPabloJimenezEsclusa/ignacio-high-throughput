@@ -30,7 +30,7 @@ jobs:
           distribution: 'temurin'
           cache: 'maven'
       - name: Setup Gradle 9.8
-        uses: gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c
+        uses: gradle/actions/setup-gradle@e8fca55a592a1b6a1217db26eec54c8faaf5aceb
         with:
           gradle-version: '9.8.2'
       - name: Build with Maven
